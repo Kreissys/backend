@@ -1,0 +1,12 @@
+[
+    {"model":"core.product","pk":1,"fields":{"slug":"guantes-hapticos","name":"Guantes Hápticos","tagline":"Navega el mundo con tacto y sonido","description":"Guantes con feedback háptico y guía por audio espacial.","hero_image":"https://via.placeholder.com/1200x600"}},
+    {"model":"core.spec","pk":1,"fields":{"product":1,"name":"Motor háptico","value":"16 puntos por mano","order":1}},
+    {"model":"core.spec","pk":2,"fields":{"product":1,"name":"Conectividad","value":"Bluetooth 5.3","order":2}},
+    {"model":"core.priceTier","pk":1,"fields":{"product":1,"name":"Starter","price_usd":"199.00","features":"Guantes + app\nActualizaciones básicas","is_most_popular":false}},
+    {"model":"core.priceTier","pk":2,"fields":{"product":1,"name":"Pro","price_usd":"299.00","features":"Guantes + app + audio 3D\nSoporte prioritario","is_most_popular":true}},
+    {"model":"core.useCase","pk":1,"fields":{"product":1,"title":"Exploración urbana","body":"Guiado por vibración y audio espacial."}},
+    {"model":"core.teammember","pk":1,"fields":{"name":"Ana Pérez","role":"CEO","bio":"Lidera visión y estrategia.","photo":"https://via.placeholder.com/256"}},
+    {"model":"core.liveSession","pk":1,"fields":{"active":true}},
+    {"model":"core.playerStat","pk":1,"fields":{"session":1,"nickname":"Jugador1","progress":25}},
+    {"model":"core.playerStat","pk":2,"fields":{"session":1,"nickname":"Jugador2","progress":60}}
+]
